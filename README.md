@@ -97,20 +97,3 @@ SubstiqAI transforms static academic timetables into an active, intelligent coor
 
 The system combines natural language understanding with deterministic scheduling, fairness-aware candidate ranking, and persistent workflow execution.
 
-#### System Architecture
-
-```mermaid
-flowchart TD
-    A[Excel Timetable] --> B[FastAPI Backend]
-    B --> C[(SQLite)]
-    C --> D[Automated Reminders]
-    D --> E[Telegram]
-    E --> F[Substitution Request]
-    F --> G[LangGraph Agent]
-    G --> H[Intent Extraction]
-    H --> I[Deterministic Scheduling]
-    I --> J[Fairness Ranking]
-    J --> K[Human Approval]
-    K --> L[Candidate Confirmation]
-    L --> M[Schedule Update]
-    M --> C
